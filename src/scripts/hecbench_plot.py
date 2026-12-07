@@ -151,7 +151,7 @@ def main():
     # Sort by speed by the first contender.
     benchmarks = sorted(benchmarks, key = lambda x: x[1][1])
 
-    benchmarks = filter_outliers(benchmarks, 10)
+    #benchmarks = filter_outliers(benchmarks, 10)
 
     if False:
         for name, numbers in benchmarks:
@@ -198,9 +198,9 @@ def main():
         ax.set_yscale('log')
         ax.set_axisbelow(True)
         ax.grid(True, 'both', 'y', linestyle='dashed', lw=0.5)
-        Formatter = ticker.FormatStrFormatter('%.1f')
-        ax.yaxis.set_major_formatter(Formatter)
-        ax.yaxis.set_minor_formatter(Formatter)
+        # Formatter = ticker.FormatStrFormatter('%.1f')
+        # ax.yaxis.set_major_formatter(Formatter)
+        # ax.yaxis.set_minor_formatter(Formatter)
 
     if options.refline:
         ax.axhline(1.0, ls='dotted')
